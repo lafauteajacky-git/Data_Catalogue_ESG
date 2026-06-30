@@ -1,0 +1,6 @@
+video_promo/node_modules/
+video_promo/rendered/
+video_promo/debug/
+video_promo/frames/
+*.mp4
+*.webm

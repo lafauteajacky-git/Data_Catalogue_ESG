@@ -1,0 +1,118 @@
+{
+  "title": "Auria ESG Catalogue - User Journey",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "fps": 30,
+  "transition_ms": 1200,
+  "video_bits_per_second": 5200000,
+  "server_port": 8765,
+  "output_file": "auria_catalogue_user_journey.mp4",
+  "scenes": [
+    {
+      "id": "01-landing",
+      "label": "Explorer le catalogue ESG",
+      "subLabel": "Une entrée premium pour naviguer dans les données ESG, climat et nature.",
+      "cursor": [250, 220],
+      "hold_ms": 2200,
+      "zoom_from": 1.0,
+      "zoom_to": 1.01,
+      "transition_to_next": "scroll",
+      "state": {
+        "section": "catalog-home"
+      }
+    },
+    {
+      "id": "02-filters",
+      "label": "Descendre vers les filtres",
+      "subLabel": "La lecture se poursuit naturellement par scroll vers l'espace de qualification.",
+      "cursor": [920, 300],
+      "hold_ms": 1800,
+      "zoom_from": 1.0,
+      "zoom_to": 1.0,
+      "transition_to_next": "focus",
+      "state": {
+        "section": "catalog-workspace"
+      }
+    },
+    {
+      "id": "03-biodiversity",
+      "label": "Sélectionner le risque biodiversité",
+      "subLabel": "Cette vue conserve plusieurs résultats pour montrer la richesse réelle du catalogue.",
+      "cursor": [944, 94],
+      "click": true,
+      "hold_ms": 2300,
+      "zoom_from": 1.005,
+      "zoom_to": 1.02,
+      "transition_to_next": "scroll",
+      "state": {
+        "risk": "Biodiversité",
+        "section": "catalog-workspace"
+      }
+    },
+    {
+      "id": "04-biodiversity-list",
+      "label": "Parcourir plusieurs bases",
+      "subLabel": "La liste présente plusieurs datasets biodiversité, consultables les uns sous les autres.",
+      "cursor": [1140, 648],
+      "hold_ms": 2200,
+      "zoom_from": 1.005,
+      "zoom_to": 1.018,
+      "transition_to_next": "overlay",
+      "state": {
+        "risk": "Biodiversité",
+        "section": "catalog-workspace",
+        "scrollOffset": 510
+      }
+    },
+    {
+      "id": "05-dataset-overlay",
+      "label": "Ouvrir la fiche détaillée",
+      "subLabel": "Un dataset biodiversité peut ensuite être analysé dans un overlay plus immersif.",
+      "cursor": [834, 506],
+      "click": true,
+      "hold_ms": 3000,
+      "zoom_from": 1.01,
+      "zoom_to": 1.025,
+      "transition_to_next": "scroll",
+      "state": {
+        "risk": "Biodiversité",
+        "select": "protected-planet-wdpa",
+        "overlay": true,
+        "section": "catalog-workspace",
+        "scrollOffset": 510
+      }
+    },
+    {
+      "id": "06-dashboard",
+      "label": "Basculer sur le dashboard ESG",
+      "subLabel": "Le scroll emmène ensuite vers une vue synthétique recalculée sur le filtre biodiversité.",
+      "cursor": [112, 365],
+      "click": true,
+      "hold_ms": 2400,
+      "zoom_from": 1.0,
+      "zoom_to": 1.015,
+      "transition_to_next": "scroll",
+      "state": {
+        "risk": "Biodiversité",
+        "section": "statistiques"
+      }
+    },
+    {
+      "id": "07-frameworks",
+      "label": "Naviguer dans les cadres réglementaires",
+      "subLabel": "Le parcours se prolonge naturellement vers les standards et textes applicables par secteur.",
+      "cursor": [114, 476],
+      "click": true,
+      "hold_ms": 2800,
+      "zoom_from": 1.0,
+      "zoom_to": 1.015,
+      "state": {
+        "frameworkSector": "banque",
+        "frameworkGeo": "ue",
+        "section": "cadres-reglementaires"
+      }
+    }
+  ]
+}

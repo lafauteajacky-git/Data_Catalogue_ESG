@@ -1,0 +1,9 @@
+{
+  "name": "auria-catalogue-video-promo",
+  "private": true,
+  "type": "module",
+  "description": "Outils de capture video continue pour le catalogue ESG Auria Advisory.",
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0"
+  }
+}

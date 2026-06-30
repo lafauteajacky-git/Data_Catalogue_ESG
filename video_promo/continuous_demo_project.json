@@ -1,0 +1,53 @@
+{
+  "title": "Auria Advisory - Catalogue ESG continuous demo",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "baseUrl": "http://127.0.0.1:4187",
+  "outputDir": "rendered",
+  "rawDir": "raw",
+  "outputWebm": "auria_catalogue_continuous_demo.webm",
+  "outputMp4": "auria_catalogue_continuous_demo.mp4",
+  "datasetFocusId": "encore-nature-knowledge-base",
+  "riskFocus": "Biodiversité",
+  "frameworkSector": "banque",
+  "frameworkGeo": "ue",
+  "captions": {
+    "intro": {
+      "eyebrow": "Auria Advisory",
+      "title": "Catalogue ESG, climat et nature",
+      "body": "Un parcours utilisateur continu pour explorer, qualifier et comparer les jeux de données utiles."
+    },
+    "filters": {
+      "eyebrow": "Filtres",
+      "title": "Cibler la biodiversité",
+      "body": "Le filtre métier focalise immédiatement la vue sur les datasets nature et biodiversité."
+    },
+    "results": {
+      "eyebrow": "Catalogue",
+      "title": "Balayer les résultats filtrés",
+      "body": "La liste des bases biodiversité est parcourue rapidement avant la sélection d'une source cible."
+    },
+    "overlay": {
+      "eyebrow": "Fiche détaillée",
+      "title": "Explorer ENCORE",
+      "body": "L'overlay met en avant usages, champs clés et méthodologie de la base ENCORE Nature Knowledge Base."
+    },
+    "stats": {
+      "eyebrow": "Dashboard ESG",
+      "title": "Balayer le dashboard",
+      "body": "Les indicateurs synthétiques prolongent la lecture du catalogue avec une vue consolidée."
+    },
+    "glossary": {
+      "eyebrow": "Glossaire",
+      "title": "Parcourir le glossaire",
+      "body": "Le glossaire ESG et climat fournit le vocabulaire commun nécessaire à l'analyse."
+    },
+    "frameworks": {
+      "eyebrow": "Cadres réglementaires",
+      "title": "Parcourir les cadres",
+      "body": "La démonstration se termine sur les standards et textes structurants avant le fondu final Auria."
+    }
+  }
+}
